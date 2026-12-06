@@ -1,2 +1,7 @@
-# adins-tool-emi-calculator
-Loan, Mortgage, Vehicle &amp; FD Calculator (tool) — Managed by Adins CMS Studio
+# Loan, Mortgage, Vehicle & FD Calculator
+
+- Type: `tool`
+- Slug: `emi-calculator`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
